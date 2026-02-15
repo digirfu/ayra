@@ -23,7 +23,7 @@ const Sidebar: React.FC = () => {
       <div className="p-4 border-b border-white/10">
         <div className="bg-white p-4 rounded-2xl flex items-center justify-center shadow-inner overflow-hidden border border-white/20">
           <img
-            src="/logo.jpeg"
+            src="./logo.jpeg"
             alt="Ayra Health Mix"
             className="h-12 w-auto object-contain"
             onError={(e) => {

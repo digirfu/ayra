@@ -34,7 +34,7 @@ const Header: React.FC<HeaderProps> = ({ onNewInvoice, searchQuery, onSearchChan
         {/* Consistent Branding Logo in Header */}
         <div className="h-16 flex items-center bg-gray-50 px-4 rounded-xl border border-gray-100 shadow-sm">
           <img
-            src="/logo.jpeg"
+            src="./logo.jpeg"
             alt="Ayra Health Mix"
             className="h-12 w-auto object-contain"
             onError={(e) => {

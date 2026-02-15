@@ -321,7 +321,7 @@ const InvoicePage: React.FC<InvoicePageProps> = ({ onSave, invoice, setInvoice, 
           <div className="flex justify-between items-start mb-8">
             <div className="flex items-start gap-8">
               <img
-                src="/logo.jpeg"
+                src="./logo.jpeg"
                 alt={invoice.company.name}
                 className="h-24 w-auto object-contain"
               />

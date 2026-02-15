@@ -23,7 +23,7 @@ const LoginPage: React.FC = () => {
             <div className="w-full max-w-md bg-white rounded-3xl shadow-xl border border-gray-100 p-8 space-y-8">
                 <div className="text-center space-y-2">
                     <div className="inline-flex items-center justify-center w-20 h-20 bg-primary/5 rounded-2xl mb-4">
-                        <img src="/logo.jpeg" alt="Ayra Health Mix" className="w-16 h-16 object-contain" />
+                        <img src="./logo.jpeg" alt="Ayra Health Mix" className="w-16 h-16 object-contain" />
                     </div>
                     <h2 className="text-3xl font-display font-bold text-charcoal">Admin Login</h2>
                     <p className="text-gray-500 text-sm">Welcome back to Ayra Health Mix Billing</p>
